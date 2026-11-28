@@ -357,7 +357,7 @@ export function QuizEngine({
                   onClick={() => selectOption(q.id, idx)}
                   disabled={showFeedbackNow}
                   className={cn(
-                    "flex w-full items-start gap-3.5 rounded-2xl border-2 p-4 text-left transition-all cursor-pointer disabled:cursor-default",
+                    "flex w-full items-start gap-3 sm:gap-3.5 rounded-2xl border-2 p-3.5 sm:p-4 text-left transition-all cursor-pointer disabled:cursor-default",
                     optionStyle
                   )}
                 >
@@ -446,29 +446,33 @@ export function QuizEngine({
         </Card>
 
         {/* Footer Controls */}
-        <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center justify-between gap-2.5">
           <Button
             variant="outline"
             onClick={() => setCurrentIdx((i) => Math.max(0, i - 1))}
             disabled={currentIdx === 0}
+            className="flex-1 sm:flex-none"
           >
             <ChevronLeft className="size-4" />
             Anterior
           </Button>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-1 sm:flex-none items-center justify-end gap-2">
             {currentIdx < activeQuestions.length - 1 ? (
-              <Button onClick={() => setCurrentIdx((i) => i + 1)}>
+              <Button
+                onClick={() => setCurrentIdx((i) => i + 1)}
+                className="w-full sm:w-auto"
+              >
                 Próxima
                 <ChevronRight className="size-4" />
               </Button>
             ) : (
               <Button
                 onClick={finishQuiz}
-                className="bg-primary text-primary-foreground px-6"
+                className="w-full sm:w-auto bg-primary text-primary-foreground sm:px-6"
               >
                 <Award className="size-4" />
-                Finalizar e Ver Resultado ({answeredCount}/{activeQuestions.length})
+                Finalizar ({answeredCount}/{activeQuestions.length})
               </Button>
             )}
           </div>

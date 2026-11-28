@@ -22,18 +22,20 @@ export default function DipApostilaPage() {
     <div className="space-y-6">
       <Tabs defaultValue="gatt" className="w-full">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <TabsList className="w-full sm:w-auto">
-            <TabsTrigger value="gatt" className="gap-2">
-              <Globe2 className="size-4" />
-              1. Direito Econômico (GATT/OMC)
+          <TabsList className="grid grid-cols-2 w-full sm:inline-flex sm:w-auto">
+            <TabsTrigger value="gatt" className="gap-1.5 sm:gap-2 px-2.5 sm:px-4 text-xs sm:text-sm">
+              <Globe2 className="size-4 shrink-0" />
+              <span className="sm:hidden">1. GATT / OMC</span>
+              <span className="hidden sm:inline">1. Direito Econômico (GATT/OMC)</span>
             </TabsTrigger>
-            <TabsTrigger value="conflitos" className="gap-2">
-              <Scale className="size-4" />
-              2. Resolução Pacífica & Casos
+            <TabsTrigger value="conflitos" className="gap-1.5 sm:gap-2 px-2.5 sm:px-4 text-xs sm:text-sm">
+              <Scale className="size-4 shrink-0" />
+              <span className="sm:hidden">2. Conflitos & Casos</span>
+              <span className="hidden sm:inline">2. Resolução Pacífica & Casos</span>
             </TabsTrigger>
           </TabsList>
 
-          <Button asChild variant="default" size="sm" className="shrink-0">
+          <Button asChild variant="default" size="sm" className="w-full sm:w-auto shrink-0">
             <Link href="/dip/simulado">
               <FileCheck2 className="size-4" />
               Ir para o Simulado (10Q)

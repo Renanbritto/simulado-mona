@@ -108,22 +108,22 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-3 md:grid-cols-1 gap-2.5 md:min-w-52 shrink-0">
-            <div className="rounded-2xl border border-border/80 bg-card/90 p-3.5 flex md:items-center md:justify-between flex-col md:flex-row gap-1">
-              <span className="text-xs text-muted-foreground">Apostilas lidas</span>
-              <span className="font-serif text-xl font-bold text-primary">
+          <div className="grid grid-cols-3 md:grid-cols-1 gap-2 sm:gap-2.5 md:min-w-52 shrink-0">
+            <div className="rounded-2xl border border-border/80 bg-card/90 p-2.5 sm:p-3.5 flex md:items-center md:justify-between flex-col md:flex-row gap-0.5 sm:gap-1 text-center md:text-left">
+              <span className="text-[11px] sm:text-xs text-muted-foreground">Apostilas</span>
+              <span className="font-serif text-lg sm:text-xl font-bold text-primary">
                 {dipCompleted + sucCompleted}/{dipSectionIds.length + sucSectionIds.length}
               </span>
             </div>
-            <div className="rounded-2xl border border-border/80 bg-card/90 p-3.5 flex md:items-center md:justify-between flex-col md:flex-row gap-1">
-              <span className="text-xs text-muted-foreground">Vade marcado</span>
-              <span className="font-serif text-xl font-bold text-gold">
+            <div className="rounded-2xl border border-border/80 bg-card/90 p-2.5 sm:p-3.5 flex md:items-center md:justify-between flex-col md:flex-row gap-0.5 sm:gap-1 text-center md:text-left">
+              <span className="text-[11px] sm:text-xs text-muted-foreground">Vade</span>
+              <span className="font-serif text-lg sm:text-xl font-bold text-gold">
                 {vadeCompleted}/{vadeMecumArticles.length}
               </span>
             </div>
-            <div className="rounded-2xl border border-border/80 bg-card/90 p-3.5 flex md:items-center md:justify-between flex-col md:flex-row gap-1">
-              <span className="text-xs text-muted-foreground">Melhor DIP</span>
-              <span className="font-serif text-xl font-bold text-sage">
+            <div className="rounded-2xl border border-border/80 bg-card/90 p-2.5 sm:p-3.5 flex md:items-center md:justify-between flex-col md:flex-row gap-0.5 sm:gap-1 text-center md:text-left">
+              <span className="text-[11px] sm:text-xs text-muted-foreground">Melhor DIP</span>
+              <span className="font-serif text-lg sm:text-xl font-bold text-sage">
                 {bestDipScore > 0 ? `${bestDipScore}%` : "—"}
               </span>
             </div>
@@ -233,41 +233,41 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-2.5">
-              <Button asChild className="w-full justify-between">
+            <div className="grid grid-cols-2 gap-2 sm:gap-2.5">
+              <Button asChild className="w-full justify-between px-3 sm:px-4 text-xs sm:text-sm">
                 <Link href="/sucessoes/apostila">
                   <span className="flex items-center gap-1.5 truncate">
                     <ScrollText className="size-4 shrink-0" />
                     Apostila
                   </span>
-                  <ArrowRight className="size-4 shrink-0" />
+                  <ArrowRight className="size-3.5 sm:size-4 shrink-0" />
                 </Link>
               </Button>
-              <Button asChild variant="gold" className="w-full justify-between">
+              <Button asChild variant="gold" className="w-full justify-between px-3 sm:px-4 text-xs sm:text-sm">
                 <Link href="/sucessoes/vade-mecum">
                   <span className="flex items-center gap-1.5 truncate">
                     <BookMarked className="size-4 shrink-0" />
                     Guia Vade
                   </span>
-                  <ArrowRight className="size-4 shrink-0" />
+                  <ArrowRight className="size-3.5 sm:size-4 shrink-0" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" className="w-full justify-between">
+              <Button asChild variant="outline" className="w-full justify-between px-3 sm:px-4 text-xs sm:text-sm">
                 <Link href="/sucessoes/simulador">
                   <span className="flex items-center gap-1.5 truncate">
                     <Calculator className="size-4 shrink-0 text-primary" />
                     Simulador
                   </span>
-                  <ArrowRight className="size-4 shrink-0" />
+                  <ArrowRight className="size-3.5 sm:size-4 shrink-0" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" className="w-full justify-between">
+              <Button asChild variant="outline" className="w-full justify-between px-3 sm:px-4 text-xs sm:text-sm">
                 <Link href="/sucessoes/simulado">
                   <span className="flex items-center gap-1.5 truncate">
                     <CheckSquare className="size-4 shrink-0 text-primary" />
                     Simulado
                   </span>
-                  <ArrowRight className="size-4 shrink-0" />
+                  <ArrowRight className="size-3.5 sm:size-4 shrink-0" />
                 </Link>
               </Button>
             </div>

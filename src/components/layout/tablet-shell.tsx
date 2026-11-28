@@ -108,7 +108,12 @@ const ROUTE_TITLES: Record<string, string> = {
 
 function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
   const pathname = usePathname();
-  const { completedTopics, checkedArticles, quizHistory } = useStudy();
+  const { completedTopics, checkedArticles, quizHistory, fontSize, setFontSize } = useStudy();
+  const mobileFontSizes: { id: ReadingFontSize; label: string }[] = [
+    { id: "sm", label: "A-" },
+    { id: "md", label: "A" },
+    { id: "lg", label: "A+" },
+  ];
 
   return (
     <div className="flex h-full flex-col">
@@ -196,7 +201,29 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
       </nav>
 
       {/* Progress Footer */}
-      <div className="p-4">
+      <div className="p-4 space-y-3">
+        {/* Mobile Font Size Selector (hidden on sm+ since top bar shows it) */}
+        <div className="sm:hidden flex items-center justify-between rounded-2xl border border-border/80 bg-muted/60 px-3.5 py-2.5">
+          <span className="text-xs font-medium text-muted-foreground">Tamanho da fonte</span>
+          <div className="flex items-center gap-1">
+            {mobileFontSizes.map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => setFontSize(s.id)}
+                className={cn(
+                  "flex min-h-8 min-w-9 items-center justify-center rounded-lg px-2 text-xs font-semibold transition-all cursor-pointer",
+                  fontSize === s.id
+                    ? "bg-card text-primary shadow-xs border border-border/60"
+                    : "text-muted-foreground hover:text-foreground"
+                )}
+              >
+                {s.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
         <div className="rounded-2xl border border-gold/30 bg-gradient-to-br from-gold-soft/75 via-card to-rose-soft/60 p-4">
           <div className="flex items-center gap-2 text-xs font-semibold text-wine">
             <Sparkles className="size-3.5 text-gold" />
@@ -316,7 +343,7 @@ export function TabletShell({ children }: { children: React.ReactNode }) {
   ];
 
   return (
-    <div className="flex min-h-screen w-full bg-background text-foreground">
+    <div className="flex min-h-screen w-full overflow-x-clip bg-background text-foreground">
       {/* Retractable Left Sidebar on Tablet Landscape & Desktop (lg+) */}
       <aside
         aria-hidden={sidebarCollapsed}
@@ -394,14 +421,14 @@ export function TabletShell({ children }: { children: React.ReactNode }) {
         </header>
 
         {/* Main Scrollable Content */}
-        <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 md:px-8 pb-24 lg:pb-12">
+        <main className="mx-auto w-full max-w-5xl flex-1 px-3.5 py-5 sm:px-6 md:px-8 pb-28 lg:pb-12">
           {children}
         </main>
 
         {/* Bottom Dock for Mobile & Tablet Portrait (< lg) */}
         <nav
           aria-label="Navegação rápida"
-          className="fixed inset-x-0 bottom-0 z-30 border-t border-border/80 bg-card/95 px-2 py-1.5 backdrop-blur-md lg:hidden"
+          className="fixed inset-x-0 bottom-0 z-30 border-t border-border/80 bg-card/95 px-2 pt-1.5 pb-[calc(0.375rem+env(safe-area-inset-bottom))] backdrop-blur-md lg:hidden"
         >
           <div className="mx-auto grid max-w-xl grid-cols-5 gap-1">
             {quickBottomNav.map((item) => {

@@ -307,7 +307,7 @@ export function VadeMecumGuide() {
                   </div>
                 </CardHeader>
 
-                <CardContent className="pl-14 sm:pl-15 space-y-3 text-sm">
+                <CardContent className="px-5 sm:pl-15 sm:pr-6 space-y-3 text-sm">
                   <p className="study-prose text-foreground/90">{item.summary}</p>
                   <div className="rounded-xl bg-background/80 border border-border/70 p-3">
                     <span className="font-semibold text-wine">Quando consultar na prova: </span>

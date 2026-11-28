@@ -351,49 +351,54 @@ export function ApostilaViewer({
 
               {/* Comparison Table */}
               {section.table && (
-                <div className="overflow-hidden rounded-2xl border border-border">
-                  {section.table.caption && (
-                    <div className="bg-muted/70 px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-wine border-b border-border">
-                      {section.table.caption}
-                    </div>
-                  )}
-                  <div className="overflow-x-auto">
-                    <table className="w-full text-left border-collapse text-sm">
-                      <thead>
-                        <tr className="bg-primary text-primary-foreground">
-                          {section.table.headers.map((h, i) => (
-                            <th
-                              key={i}
-                              className="px-4 py-3 font-semibold text-xs uppercase tracking-wider"
-                            >
-                              {h}
-                            </th>
-                          ))}
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-border/70">
-                        {section.table.rows.map((row, rIdx) => (
-                          <tr
-                            key={rIdx}
-                            className="odd:bg-card even:bg-muted/30 align-top"
-                          >
-                            {row.map((cell, cIdx) => (
-                              <td
-                                key={cIdx}
-                                className={cn(
-                                  "px-4 py-3.5 leading-relaxed",
-                                  cIdx === 0
-                                    ? "font-semibold text-foreground min-w-36"
-                                    : "text-foreground/85 min-w-44"
-                                )}
+                <div className="space-y-1.5">
+                  <p className="sm:hidden text-[11px] font-medium text-muted-foreground text-right">
+                    Deslize a tabela para o lado →
+                  </p>
+                  <div className="overflow-hidden rounded-2xl border border-border">
+                    {section.table.caption && (
+                      <div className="bg-muted/70 px-3.5 sm:px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-wine border-b border-border">
+                        {section.table.caption}
+                      </div>
+                    )}
+                    <div className="overflow-x-auto">
+                      <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                          <tr className="bg-primary text-primary-foreground">
+                            {section.table.headers.map((h, i) => (
+                              <th
+                                key={i}
+                                className="px-3 sm:px-4 py-2.5 sm:py-3 font-semibold text-[11px] sm:text-xs uppercase tracking-wider"
                               >
-                                {cell}
-                              </td>
+                                {h}
+                              </th>
                             ))}
                           </tr>
-                        ))}
-                      </tbody>
-                    </table>
+                        </thead>
+                        <tbody className="divide-y divide-border/70">
+                          {section.table.rows.map((row, rIdx) => (
+                            <tr
+                              key={rIdx}
+                              className="odd:bg-card even:bg-muted/30 align-top"
+                            >
+                              {row.map((cell, cIdx) => (
+                                <td
+                                  key={cIdx}
+                                  className={cn(
+                                    "px-3 sm:px-4 py-3 sm:py-3.5 leading-relaxed",
+                                    cIdx === 0
+                                      ? "font-semibold text-foreground min-w-28 sm:min-w-36"
+                                      : "text-foreground/85 min-w-40 sm:min-w-44"
+                                  )}
+                                >
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
                   </div>
                 </div>
               )}
