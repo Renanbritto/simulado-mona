@@ -6,6 +6,7 @@ import type { QuizAttempt, ReadingFontSize, ReadingTheme } from "@/types/study";
 interface StudyStoreState {
   theme: ReadingTheme;
   fontSize: ReadingFontSize;
+  sidebarCollapsed: boolean;
   completedTopics: string[];
   checkedArticles: string[];
   quizHistory: QuizAttempt[];
@@ -14,6 +15,7 @@ interface StudyStoreState {
 interface StudyContextValue extends StudyStoreState {
   setTheme: (theme: ReadingTheme) => void;
   setFontSize: (size: ReadingFontSize) => void;
+  toggleSidebarCollapsed: () => void;
   toggleTopicCompleted: (topicId: string) => void;
   toggleArticleChecked: (articleId: string) => void;
   recordQuizAttempt: (attempt: Omit<QuizAttempt, "id" | "dateIso">) => void;
@@ -25,6 +27,7 @@ const STORAGE_KEY = "mona-simulado:state:v1";
 const DEFAULT_STATE: StudyStoreState = {
   theme: "paper",
   fontSize: "md",
+  sidebarCollapsed: false,
   completedTopics: [],
   checkedArticles: [],
   quizHistory: [],
@@ -58,6 +61,7 @@ function readSnapshot(): StudyStoreState {
         parsed.fontSize === "sm" || parsed.fontSize === "md" || parsed.fontSize === "lg"
           ? parsed.fontSize
           : "md",
+      sidebarCollapsed: Boolean(parsed.sidebarCollapsed),
       completedTopics: Array.isArray(parsed.completedTopics) ? parsed.completedTopics : [],
       checkedArticles: Array.isArray(parsed.checkedArticles) ? parsed.checkedArticles : [],
       quizHistory: Array.isArray(parsed.quizHistory) ? parsed.quizHistory : [],
@@ -123,6 +127,10 @@ export function StudyProvider({ children }: { children: React.ReactNode }) {
     updateStore((prev) => ({ ...prev, fontSize }));
   }, []);
 
+  const toggleSidebarCollapsed = useCallback(() => {
+    updateStore((prev) => ({ ...prev, sidebarCollapsed: !prev.sidebarCollapsed }));
+  }, []);
+
   const toggleTopicCompleted = useCallback((topicId: string) => {
     updateStore((prev) => ({
       ...prev,
@@ -172,6 +180,7 @@ export function StudyProvider({ children }: { children: React.ReactNode }) {
         ...state,
         setTheme,
         setFontSize,
+        toggleSidebarCollapsed,
         toggleTopicCompleted,
         toggleArticleChecked,
         recordQuizAttempt,

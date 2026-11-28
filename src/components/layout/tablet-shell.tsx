@@ -13,6 +13,8 @@ import {
   Home,
   Menu,
   Moon,
+  PanelLeftClose,
+  PanelLeftOpen,
   Scale,
   ScrollText,
   Sparkles,
@@ -301,6 +303,7 @@ function ReadingControls() {
 export function TabletShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const { sidebarCollapsed, toggleSidebarCollapsed } = useStudy();
 
   const pageTitle = ROUTE_TITLES[pathname] ?? "Mona Simulado";
 
@@ -314,9 +317,19 @@ export function TabletShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="flex min-h-screen w-full bg-background text-foreground">
-      {/* Persistent Left Sidebar on Tablet Landscape & Desktop (lg+) */}
-      <aside className="hidden lg:flex lg:w-72 lg:shrink-0 lg:flex-col lg:border-r lg:border-border/80 lg:bg-card/85 lg:sticky lg:top-0 lg:h-screen">
-        <SidebarNav />
+      {/* Retractable Left Sidebar on Tablet Landscape & Desktop (lg+) */}
+      <aside
+        aria-hidden={sidebarCollapsed}
+        className={cn(
+          "hidden lg:flex lg:shrink-0 lg:flex-col lg:bg-card/85 lg:sticky lg:top-0 lg:h-screen overflow-hidden transition-[width,opacity,border-color] duration-250 ease-out",
+          sidebarCollapsed
+            ? "lg:w-0 lg:opacity-0 lg:border-r-0 pointer-events-none"
+            : "lg:w-72 lg:opacity-100 lg:border-r lg:border-border/80"
+        )}
+      >
+        <div className="w-72 h-full">
+          <SidebarNav />
+        </div>
       </aside>
 
       {/* Main Column */}
@@ -324,6 +337,7 @@ export function TabletShell({ children }: { children: React.ReactNode }) {
         {/* Sticky Top Bar */}
         <header className="sticky top-0 z-30 flex min-h-16 items-center justify-between gap-3 border-b border-border/80 bg-background/90 px-4 sm:px-6 backdrop-blur-md">
           <div className="flex items-center gap-3 min-w-0">
+            {/* Mobile & Tablet Portrait Drawer Trigger (< lg) */}
             <Sheet open={drawerOpen} onOpenChange={setDrawerOpen}>
               <SheetTrigger asChild>
                 <Button
@@ -343,8 +357,31 @@ export function TabletShell({ children }: { children: React.ReactNode }) {
               </SheetContent>
             </Sheet>
 
+            {/* Desktop & Tablet Landscape Sidebar Collapse Trigger (lg+) */}
+            <Button
+              type="button"
+              variant="outline"
+              size="icon"
+              onClick={toggleSidebarCollapsed}
+              title={sidebarCollapsed ? "Expandir menu lateral" : "Recolher menu lateral"}
+              aria-label={sidebarCollapsed ? "Expandir menu lateral" : "Recolher menu lateral"}
+              aria-expanded={!sidebarCollapsed}
+              className="hidden lg:inline-flex shrink-0"
+            >
+              {sidebarCollapsed ? (
+                <PanelLeftOpen className="size-5 text-primary" />
+              ) : (
+                <PanelLeftClose className="size-5 text-muted-foreground" />
+              )}
+            </Button>
+
             <div className="min-w-0">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-gold lg:hidden">
+              <p
+                className={cn(
+                  "text-[11px] font-semibold uppercase tracking-[0.14em] text-gold",
+                  !sidebarCollapsed && "lg:hidden"
+                )}
+              >
                 Mona Simulado
               </p>
               <h1 className="truncate font-serif text-base sm:text-lg font-semibold text-foreground">
