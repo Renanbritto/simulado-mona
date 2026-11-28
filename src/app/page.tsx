@@ -102,9 +102,9 @@ export default function HomePage() {
               <span className="text-primary">Sucessões</span>.
             </h2>
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-              Apostilas detalhadas com casos práticos, simulados no formato da prova, guia colorido
-              de artigos para marcar no seu Vade Mecum e exportação em PDF com 1 toque — tudo
-              adaptado para leitura confortável no tablet.
+              Apostilas com casos práticos, simulados no formato da prova, guia colorido de artigos
+              para marcar no seu Vade Mecum e exportação em PDF com 1 toque. Tudo para o amor da
+              minha vida mandar bem na prova 🤍
             </p>
           </div>
 
