@@ -1,26 +1,197 @@
 @import "tailwindcss";
+@import "tw-animate-css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root,
+html[data-theme="paper"] {
+  --background: #FAF6F0;
+  --foreground: #2A1E21;
+  --card: #FFFDF9;
+  --card-foreground: #2A1E21;
+  --popover: #FFFDF9;
+  --popover-foreground: #2A1E21;
+  --primary: #6E1F36;
+  --primary-foreground: #FDF9F5;
+  --secondary: #F4E7E9;
+  --secondary-foreground: #5C1D30;
+  --muted: #F2EBE1;
+  --muted-foreground: #6C5A5E;
+  --accent: #F3E5E7;
+  --accent-foreground: #5C1D30;
+  --destructive: #B42336;
+  --destructive-foreground: #FFFFFF;
+  --border: #E8DDD2;
+  --input: #DDD0C4;
+  --ring: #8B2F4A;
+
+  /* Editorial Palette Tokens */
+  --wine: #6E1F36;
+  --wine-soft: #F6E9EC;
+  --rose-dust: #B86E78;
+  --rose-soft: #F9EDEF;
+  --gold: #9E7834;
+  --gold-soft: #F7F0E0;
+  --sage: #3D6B59;
+  --sage-soft: #E9F3EE;
+  --slate-blue: #38587A;
+  --slate-blue-soft: #EAF1F8;
+}
+
+html[data-theme="sepia"] {
+  --background: #F3E9D8;
+  --foreground: #33241C;
+  --card: #FAF3E6;
+  --card-foreground: #33241C;
+  --popover: #FAF3E6;
+  --popover-foreground: #33241C;
+  --primary: #6E1F36;
+  --primary-foreground: #FCF6EC;
+  --secondary: #EBDAC9;
+  --secondary-foreground: #5A1E2F;
+  --muted: #E9DCC8;
+  --muted-foreground: #6B5647;
+  --accent: #EAD7C7;
+  --accent-foreground: #5A1E2F;
+  --destructive: #A62639;
+  --destructive-foreground: #FFFFFF;
+  --border: #DFCEB8;
+  --input: #D2BEA4;
+  --ring: #8B2F4A;
+
+  --wine: #6E1F36;
+  --wine-soft: #EFE0DF;
+  --rose-dust: #A55E68;
+  --rose-soft: #F2E2DE;
+  --gold: #8E6926;
+  --gold-soft: #F0E3C7;
+  --sage: #35614F;
+  --sage-soft: #E3ECE2;
+  --slate-blue: #345270;
+  --slate-blue-soft: #E4EBF0;
+}
+
+html[data-theme="dark"] {
+  --background: #171114;
+  --foreground: #F5ECE7;
+  --card: #21181C;
+  --card-foreground: #F5ECE7;
+  --popover: #241A1F;
+  --popover-foreground: #F5ECE7;
+  --primary: #D88A97;
+  --primary-foreground: #1C0F14;
+  --secondary: #2F2127;
+  --secondary-foreground: #F4DFE3;
+  --muted: #281D22;
+  --muted-foreground: #B8A5AB;
+  --accent: #312229;
+  --accent-foreground: #F4DFE3;
+  --destructive: #E05A6D;
+  --destructive-foreground: #1A0E11;
+  --border: #392930;
+  --input: #47343D;
+  --ring: #D88A97;
+
+  --wine: #E094A1;
+  --wine-soft: #332028;
+  --rose-dust: #D98E99;
+  --rose-soft: #312127;
+  --gold: #D9B36C;
+  --gold-soft: #2E251A;
+  --sage: #7BC2A4;
+  --sage-soft: #1B2C25;
+  --slate-blue: #8CB6E0;
+  --slate-blue-soft: #1C2733;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-wine: var(--wine);
+  --color-wine-soft: var(--wine-soft);
+  --color-rose-dust: var(--rose-dust);
+  --color-rose-soft: var(--rose-soft);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-slate-blue: var(--slate-blue);
+  --color-slate-blue-soft: var(--slate-blue-soft);
+
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, Cambria, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-rose-soft selection:text-wine;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Tablet Reading Font Scale (only affects apostila / study text) */
+html[data-font-size="sm"] .study-prose {
+  font-size: 0.94rem;
+  line-height: 1.72;
+}
+
+html[data-font-size="md"] .study-prose {
+  font-size: 1.04rem;
+  line-height: 1.78;
+}
+
+html[data-font-size="lg"] .study-prose {
+  font-size: 1.18rem;
+  line-height: 1.84;
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+.animate-accordion-down {
+  animation: accordion-down 0.2s ease-out;
+}
+
+.animate-accordion-up {
+  animation: accordion-up 0.2s ease-out;
 }
