@@ -420,6 +420,13 @@ export function TabletShell({ children }: { children: React.ReactNode }) {
         {/* Main Scrollable Content */}
         <main className="mx-auto w-full max-w-5xl flex-1 px-3.5 py-5 sm:px-6 md:px-8 pb-28 lg:pb-12">
           {children}
+          <footer className="mt-12 border-t border-border/70 pt-6 text-center">
+            <p className="font-serif text-sm italic text-muted-foreground">
+              Desenvolvido com carinho por quem ama muito a{" "}
+              <span className="not-italic font-semibold text-primary">Monalysa</span> e torce por
+              cada conquista sua.
+            </p>
+          </footer>
         </main>
 
         {/* Bottom Dock for Mobile & Tablet Portrait (< lg) */}
