@@ -10,7 +10,7 @@ export const dipGattModule: StudyModule = {
   estimatedMinutes: 35,
   pdfThemeId: "dip-gatt",
   intro:
-    "O Direito Internacional Econômico regula as trocas comerciais, financeiras e de investimentos entre Estados. Na prova de Direito Internacional Público, o eixo central desse tema é o sistema multilateral de comércio nascido com o GATT (General Agreement on Tariffs and Trade — Acordo Geral sobre Tarifas e Comércio) em 1947 e institucionalizado com a criação da OMC (Organização Mundial do Comércio) em 1994/1995.",
+    "O Direito Internacional Econômico regula as trocas comerciais, financeiras e de investimentos entre Estados. Na prova de Direito Internacional Público, o eixo central desse tema é o sistema multilateral de comércio nascido com o GATT (General Agreement on Tariffs and Trade, Acordo Geral sobre Tarifas e Comércio) em 1947 e institucionalizado com a criação da OMC (Organização Mundial do Comércio) em 1994/1995.",
   sections: [
     {
       id: "gatt-origem",
@@ -20,8 +20,8 @@ export const dipGattModule: StudyModule = {
         "Como um acordo provisório sobre tarifas acabou governando o comércio mundial por quase 50 anos até o surgimento da OMC.",
       paragraphs: [
         "Ao fim da Segunda Guerra Mundial, na Conferência de Bretton Woods (1944), as potências buscaram reconstruir a ordem econômica internacional sobre três pilares institucionais: o Fundo Monetário Internacional (FMI), voltado à estabilidade cambial e balanço de pagamentos; o Banco Internacional para Reconstrução e Desenvolvimento (BIRD / Banco Mundial), focado em financiamento e reconstrução; e uma projetada Organização Internacional do Comércio (OIC).",
-        "O tratado constitutivo da OIC — a Carta de Havana (1948) — nunca entrou em vigor, principalmente pela recusa do Congresso dos Estados Unidos em ratificá-lo por receio de perda de soberania comercial. Diante desse vácuo, 23 países (entre eles o Brasil) colocaram em aplicação provisória, via Protocolo de Aplicação Provisória, apenas o capítulo tarifário que já havia sido negociado em Genebra: o GATT de 1947.",
-        "Durante quase meio século (1947–1994), o GATT funcionou como um acordo multilateral provisório (e não como uma organização internacional dotada de personalidade jurídica própria — seus membros eram chamados de 'Partes Contratantes', não de 'Estados-Membros'). Ele evoluía por meio de Rodadas de Negociação comercial, sendo a mais importante a Rodada Uruguai (1986–1994), encerrada com o Acordo de Marraquexe (1994), que fundou a OMC (em vigor desde 1º de janeiro de 1995) e incorporou o texto atualizado como GATT 1994.",
+        "O tratado constitutivo da OIC, a Carta de Havana (1948), nunca entrou em vigor, principalmente pela recusa do Congresso dos Estados Unidos em ratificá-lo por receio de perda de soberania comercial. Diante desse vácuo, 23 países (entre eles o Brasil) colocaram em aplicação provisória, via Protocolo de Aplicação Provisória, apenas o capítulo tarifário que já havia sido negociado em Genebra: o GATT de 1947.",
+        "Durante quase meio século (1947 a 1994), o GATT funcionou como um acordo multilateral provisório (e não como uma organização internacional dotada de personalidade jurídica própria, seus membros eram chamados de 'Partes Contratantes', não de 'Estados-Membros'). Ele evoluía por meio de Rodadas de Negociação comercial, sendo a mais importante a Rodada Uruguai (1986 a 1994), encerrada com o Acordo de Marraquexe (1994), que fundou a OMC (em vigor desde 1º de janeiro de 1995) e incorporou o texto atualizado como GATT 1994.",
       ],
       articles: ["Acordo de Marraquexe (1994)", "GATT 1947 / GATT 1994"],
       table: {
@@ -58,7 +58,7 @@ export const dipGattModule: StudyModule = {
       callout: {
         variant: "warning",
         title: "Pegadinha Clássica de Múltipla Escolha",
-        body: "O GATT 1947 NÃO foi extinto juridicamente de forma a desaparecer seu texto: suas regras substantivas foram incorporadas ao arcabouço da OMC sob a denominação de GATT 1994 (Anexo 1A do Acordo de Marraquexe). Além disso, o GATT 1947 NÃO possuía personalidade jurídica internacional — quem possui personalidade jurídica é a OMC.",
+        body: "O GATT 1947 NÃO foi extinto juridicamente de forma a desaparecer seu texto: suas regras substantivas foram incorporadas ao arcabouço da OMC sob a denominação de GATT 1994 (Anexo 1A do Acordo de Marraquexe). Além disso, o GATT 1947 NÃO possuía personalidade jurídica internacional: quem possui personalidade jurídica é a OMC.",
       },
     },
     {
@@ -72,8 +72,8 @@ export const dipGattModule: StudyModule = {
       ],
       bulletPoints: [
         {
-          label: "Cláusula da Nação Mais Favorecida — NMF (Art. I do GATT)",
-          text: "Impõe igualdade EXTERNA entre parceiros comerciais. Qualquer vantagem, favor, privilégio ou redução tarifária concedida por um Membro a um produto originário de qualquer país deve ser estendida imediata e incondicionalmente a produtos similares de TODOS os demais Membros. Exceções legítimas: (a) blocos regionais — Zonas de Livre Comércio e Uniões Aduaneiras como o Mercosul e a UE (Art. XXIV do GATT); e (b) Cláusula de Habilitação / Sistema Geral de Preferências (SGP), permitindo tratamento mais favorável a países em desenvolvimento.",
+          label: "Cláusula da Nação Mais Favorecida (NMF, Art. I do GATT)",
+          text: "Impõe igualdade EXTERNA entre parceiros comerciais. Qualquer vantagem, favor, privilégio ou redução tarifária concedida por um Membro a um produto originário de qualquer país deve ser estendida imediata e incondicionalmente a produtos similares de TODOS os demais Membros. Exceções legítimas: (a) blocos regionais: Zonas de Livre Comércio e Uniões Aduaneiras como o Mercosul e a UE (Art. XXIV do GATT); e (b) Cláusula de Habilitação / Sistema Geral de Preferências (SGP), permitindo tratamento mais favorável a países em desenvolvimento.",
         },
         {
           label: "Princípio do Tratamento Nacional (Art. III do GATT)",
@@ -111,10 +111,10 @@ export const dipGattModule: StudyModule = {
       number: "1.3",
       title: "Exceções Gerais (Art. XX) e Segurança Nacional (Art. XXI)",
       summary:
-        "Quando um Estado pode restringir legitimamente o comércio para proteger a saúde, o meio ambiente ou sua segurança — e o filtro do chapeau.",
+        "Quando um Estado pode restringir legitimamente o comércio para proteger a saúde, o meio ambiente ou sua segurança, e o filtro do chapeau.",
       paragraphs: [
         "O GATT reconhece que o livre comércio não é um valor absoluto acima da vida, da saúde pública, do meio ambiente ou da segurança estatal. Por isso, o Art. XX traz um rol taxativo de Exceções Gerais que autorizam medidas restritivas ao comércio, desde que cumpram um teste rigoroso em duas etapas desenvolvido pela jurisprudência da OMC.",
-        "Na primeira etapa, a medida deve se enquadrar em uma das alíneas do Art. XX — as mais cobradas são: alínea (a) moral pública; alínea (b) proteção da vida ou saúde humana, animal ou vegetal; e alínea (g) conservação de recursos naturais exauríveis (desde que acompanhada de restrições à produção ou consumo domésticos).",
+        "Na primeira etapa, a medida deve se enquadrar em uma das alíneas do Art. XX: as mais cobradas são: alínea (a) moral pública; alínea (b) proteção da vida ou saúde humana, animal ou vegetal; e alínea (g) conservação de recursos naturais exauríveis (desde que acompanhada de restrições à produção ou consumo domésticos).",
         "Na segunda etapa, a medida precisa passar pelo teste do 'chapeau' (caput do Art. XX): ela não pode ser aplicada de modo a constituir discriminação arbitrária ou injustificável entre países onde prevaleçam as mesmas condições, nem configurar uma restrição disfarçada ao comércio internacional.",
         "Já o Art. XXI prevê a Exceção de Segurança Nacional, autorizando medidas consideradas necessárias pelo Estado para proteger interesses essenciais de segurança (materiais fissionáveis, comércio de armas, tempos de guerra ou grave emergência nas relações internacionais, ou cumprimento de sanções do Conselho de Segurança da ONU).",
       ],
@@ -125,7 +125,7 @@ export const dipGattModule: StudyModule = {
       number: "1.4",
       title: "Medidas de Defesa Comercial: Antidumping, Compensatórias e Salvaguardas",
       summary:
-        "Os três remédios comerciais do sistema GATT/OMC — saiba diferenciar práticas desleais de comércio leal.",
+        "Os três remédios comerciais do sistema GATT/OMC: saiba diferenciar práticas desleais de comércio leal.",
       paragraphs: [
         "Outro tema recorrente em provas de múltipla escolha são os instrumentos de Defesa Comercial (trade remedies). Eles permitem que um Estado imponha temporariamente sobretaxas ou restrições quando a indústria nacional sofre dano por conta de importações. O segredo para acertar toda questão é separar o que combate prática DESLEAL (dumping e subsídios) do que responde a um surto de comércio LEAL (salvaguardas).",
       ],
@@ -148,7 +148,7 @@ export const dipGattModule: StudyModule = {
           [
             "Salvaguardas (Art. XIX GATT)",
             "Comércio LEAL (válvula de escape)",
-            "Não há conduta ilícita — apenas aumento súbito, imprevisto e expressivo de importações",
+            "Não há conduta ilícita, apenas aumento súbito, imprevisto e expressivo de importações",
             "Exige 'prejuízo grave' (mais rigoroso que dano material). Medida temporária, aplicada em regra de forma não seletiva (NMF) a todas as origens, para permitir reestruturação da indústria local.",
           ],
         ],
@@ -171,8 +171,8 @@ export const dipGattModule: StudyModule = {
       summary:
         "A 'joia da coroa' da OMC: etapas do procedimento, consenso negativo e retaliação cruzada.",
       paragraphs: [
-        "O Entendimento sobre Regras e Procedimentos que Regem a Solução de Controvérsias (ESC / DSU — Anexo 2 do Acordo de Marraquexe) criou o mais efetivo sistema jurisdicional do comércio mundial. Somente Estados-Membros da OMC possuem legitimidade ativa e passiva (empresas privadas não podem acionar diretamente o OSC, devendo provocar seu próprio governo).",
-        "O procedimento é estruturado em etapas claras e céleres: (1) Consultas bilaterais obrigatórias (prazo de 60 dias) — fase diplomática para tentativa de acordo amigável; (2) Estabelecimento de um Painel (Grupo Especial), composto geralmente por 3 especialistas independentes que analisam fatos e direito e emitem um relatório; (3) Recurso ao Órgão de Apelação (Appellate Body), órgão permanente de 7 membros que revisa exclusivamente questões de direito; (4) Adoção do relatório pelo OSC sob a regra do CONSENSO NEGATIVO (o relatório é automaticamente adotado, salvo se TODOS os membros — inclusive o vencedor — votarem contra); e (5) Implementação ou, em caso de descumprimento, autorização de suspensão de concessões (retaliação comercial, inclusive retaliação cruzada em setores como serviços ou propriedade intelectual).",
+        "O Entendimento sobre Regras e Procedimentos que Regem a Solução de Controvérsias (ESC / DSU, Anexo 2 do Acordo de Marraquexe) criou o mais efetivo sistema jurisdicional do comércio mundial. Somente Estados-Membros da OMC possuem legitimidade ativa e passiva (empresas privadas não podem acionar diretamente o OSC, devendo provocar seu próprio governo).",
+        "O procedimento é estruturado em etapas claras e céleres: (1) Consultas bilaterais obrigatórias (prazo de 60 dias), fase diplomática para tentativa de acordo amigável; (2) Estabelecimento de um Painel (Grupo Especial), composto geralmente por 3 especialistas independentes que analisam fatos e direito e emitem um relatório; (3) Recurso ao Órgão de Apelação (Appellate Body), órgão permanente de 7 membros que revisa exclusivamente questões de direito; (4) Adoção do relatório pelo OSC sob a regra do CONSENSO NEGATIVO (o relatório é automaticamente adotado, salvo se TODOS os membros, inclusive o vencedor, votarem contra); e (5) Implementação ou, em caso de descumprimento, autorização de suspensão de concessões (retaliação comercial, inclusive retaliação cruzada em setores como serviços ou propriedade intelectual).",
       ],
       articles: ["ESC / DSU (Anexo 2 da OMC)", "Art. 22 DSU (Retaliação Cruzada)"],
       callout: {
@@ -188,7 +188,7 @@ export const dipGattModule: StudyModule = {
       title: "Caso dos Pneus Reformados (Brasil × União Europeia)",
       subtitle: "Proteção ambiental e saúde pública (Art. XX) vs. Proibição de restrições quantitativas (Art. XI)",
       category: "GATT / OMC",
-      year: "2005–2007",
+      year: "2005 a 2007",
       organ: "OSC / OMC (DS332)",
       parties: "União Europeia (Reclamante) × Brasil (Demandado)",
       facts:
@@ -206,7 +206,7 @@ export const dipGattModule: StudyModule = {
       title: "Contencioso do Algodão (Brasil × Estados Unidos)",
       subtitle: "Subsídios agrícolas proibidos e autorização histórica de retaliação cruzada",
       category: "GATT / OMC",
-      year: "2002–2014",
+      year: "2002 a 2014",
       organ: "OSC / OMC (DS267)",
       parties: "Brasil (Reclamante) × Estados Unidos (Demandado)",
       facts:
@@ -214,7 +214,7 @@ export const dipGattModule: StudyModule = {
       legalIssue:
         "Os programas norte-americanos violavam o Acordo sobre Agricultura e o Acordo sobre Subsídios e Medidas Compensatórias (SMC) da OMC?",
       decision:
-        "O Brasil obteve vitória histórica no Painel e no Órgão de Apelação. Diante da demora dos EUA em cumprir a decisão, a OMC autorizou o Brasil a aplicar contramedidas de US$ 829 milhões/ano, incluindo a RETALIAÇÃO CRUZADA (suspensão de direitos de propriedade intelectual — TRIPS — e serviços). Sob pressão dessa autorização, os EUA negociaram acordo com o Brasil prevendo repasses ao Instituto Brasileiro do Algodão (IBA) e reforma na Farm Bill.",
+        "O Brasil obteve vitória histórica no Painel e no Órgão de Apelação. Diante da demora dos EUA em cumprir a decisão, a OMC autorizou o Brasil a aplicar contramedidas de US$ 829 milhões/ano, incluindo a RETALIAÇÃO CRUZADA (suspensão de direitos de propriedade intelectual, TRIPS, e serviços). Sob pressão dessa autorização, os EUA negociaram acordo com o Brasil prevendo repasses ao Instituto Brasileiro do Algodão (IBA) e reforma na Farm Bill.",
       examTakeaway:
         "Demonstra a eficácia real do OSC da OMC (país em desenvolvimento vencendo superpotência) e ilustra na prática o instituto da retaliação cruzada (Art. 22.3 do DSU).",
       articles: ["Acordo SMC", "Art. 22 DSU (Retaliação Cruzada)"],
@@ -224,7 +224,7 @@ export const dipGattModule: StudyModule = {
       title: "Caso Embraer × Bombardier (Brasil × Canadá)",
       subtitle: "Disputa bilateral sobre subsídios à exportação no setor aeronáutico",
       category: "GATT / OMC",
-      year: "1996–2002",
+      year: "1996 a 2002",
       organ: "OSC / OMC (DS46 e DS70)",
       parties: "Brasil × Canadá (ações recíprocas)",
       facts:
@@ -234,12 +234,12 @@ export const dipGattModule: StudyModule = {
       decision:
         "A OMC considerou que partes de ambos os programas violavam as regras contra subsídios proibidos à exportação, exigindo que o Brasil reformulasse o PROEX para alinhá-lo às taxas de referência internacionais (CIRR/OCDE) e que o Canadá ajustasse seus programas de fomento.",
       examTakeaway:
-        "Clássico exemplo de subsídios proibidos ('caixa vermelha') — aqueles condicionados ao desempenho exportador — e de como empresas privadas dependem de seus Estados para litigar na OMC.",
+        "Clássico exemplo de subsídios proibidos ('caixa vermelha'), aqueles condicionados ao desempenho exportador, e de como empresas privadas dependem de seus Estados para litigar na OMC.",
       articles: ["Art. 3º Acordo SMC", "Art. XVI GATT"],
     },
     {
       id: "caso-camaroes",
-      title: "Caso Camarões–Tartarugas (EUA × Índia, Malásia, Paquistão e Tailândia)",
+      title: "Caso Camarões-Tartarugas (EUA × Índia, Malásia, Paquistão e Tailândia)",
       subtitle: "Interpretação evolutiva de 'recursos naturais exauríveis' e unilateralismo ambiental",
       category: "GATT / OMC",
       year: "1998",
@@ -287,7 +287,7 @@ export const dipConflitosModule: StudyModule = {
       summary:
         "Art. 2º (§3º e §4º), Art. 33 da Carta da ONU, princípio do consentimento estatal e diferença entre Capítulo VI e Capítulo VII.",
       paragraphs: [
-        "Até o século XX, a guerra era vista como um instrumento lícito de política externa. Após o Pacto Briand-Kellogg (1928) e, definitivamente, com a Carta da ONU (1945), consolidou-se a proibição geral da ameaça ou do uso da força (Art. 2º, §4º) — admitindo-se apenas duas exceções clássicas: a legítima defesa individual ou coletiva (Art. 51) e a ação coercitiva autorizada pelo Conselho de Segurança sob o Capítulo VII.",
+        "Até o século XX, a guerra era vista como um instrumento lícito de política externa. Após o Pacto Briand-Kellogg (1928) e, definitivamente, com a Carta da ONU (1945), consolidou-se a proibição geral da ameaça ou do uso da força (Art. 2º, §4º): admitindo-se apenas duas exceções clássicas: a legítima defesa individual ou coletiva (Art. 51) e a ação coercitiva autorizada pelo Conselho de Segurança sob o Capítulo VII.",
         "Como corolário direto dessa proibição, o Art. 2º, §3º da Carta da ONU estabelece o dever cogente de todos os Estados resolverem suas controvérsias internacionais por meios pacíficos, de modo que não sejam ameaçadas a paz, a segurança internacional e a justiça.",
         "O Art. 33 da Carta da ONU lista os principais meios pacíficos: negociação, inquérito, mediação, conciliação, arbitragem, solução judicial, recurso a entidades ou acordos regionais, ou qualquer outro meio pacífico à escolha das partes. Trata-se de um ROL EXEMPLIFICATIVO que consagra o Princípio da Livre Escolha dos Meios: em razão da igualdade soberana, nenhum Estado pode ser obrigado a submeter um litígio a determinado meio ou tribunal sem o seu consentimento.",
         "Atenção ao papel do Conselho de Segurança da ONU (CSNU): no Capítulo VI (Solução Pacífica de Controvérsias), o CSNU pode investigar situações e RECOMENDAR procedimentos ou termos de solução (resoluções não vinculantes). Já no Capítulo VII (Ameaça à Paz, Ruptura da Paz e Ato de Agressão), o CSNU pode adotar decisões OBRIGATÓRIAS, incluindo sanções econômicas (Art. 41) ou uso da força (Art. 42).",
@@ -295,7 +295,7 @@ export const dipConflitosModule: StudyModule = {
       articles: [
         "Art. 2º, §3º e §4º Carta da ONU",
         "Art. 33 Carta da ONU",
-        "Capítulo VI (Arts. 33–38) vs. Capítulo VII (Arts. 39–51)",
+        "Capítulo VI (Arts. 33 a 38) vs. Capítulo VII (Arts. 39 a 51)",
         "Art. 4º, VII CF/88 (Princípio brasileiro)",
       ],
       callout: {
@@ -362,18 +362,18 @@ export const dipConflitosModule: StudyModule = {
       summary:
         "Decisões fundamentadas no Direito Internacional com força obrigatória, definitiva e vinculante (coisa julgada).",
       paragraphs: [
-        "Nos meios jurisdicionais, as partes transferem a resolução da controvérsia a um terceiro imparcial (árbitro ou corte) que decide com base no Direito Internacional (ou por equidade — ex aequo et bono — somente se as partes autorizarem expressamente). A decisão tem caráter OBRIGATÓRIO e vinculante.",
+        "Nos meios jurisdicionais, as partes transferem a resolução da controvérsia a um terceiro imparcial (árbitro ou corte) que decide com base no Direito Internacional (ou por equidade, ex aequo et bono, somente se as partes autorizarem expressamente). A decisão tem caráter OBRIGATÓRIO e vinculante.",
         "1. ARBITRAGEM INTERNACIONAL: É um meio jurisdicional (embora não-judicial, pois não integra corte permanente pré-constituída). Os próprios Estados escolhem os árbitros, o procedimento e o direito aplicável. Surge por meio de um 'compromisso arbitral' (firmado após o surgimento do litígio) ou de uma 'cláusula compromissória' (inserida previamente em um tratado). A Corte Permanente de Arbitragem (CPA), criada nas Convenções de Haia (1899/1907), não é um tribunal fixo, mas uma lista de árbitros e estrutura administrativa. A decisão chama-se LAUDO ARBITRAL (ou sentença arbitral): é obrigatório, definitivo e irrecorrível quanto ao mérito (admitindo apenas pedidos de interpretação, revisão por fato novo ou arguição de nulidade por excesso de poder/corrupção).",
         "2. SOLUÇÃO JUDICIAL (CORTES PERMANENTES): Realizada por tribunais pré-constituídos, permanentes, com regras processuais e quadro de juízes já fixados antes do conflito. O órgão paradigmático é a CORTE INTERNACIONAL DE JUSTIÇA (CIJ), sediada em Haia (Países Baixos), principal órgão judiciário da ONU, composta por 15 juízes eleitos pela AGNU e pelo CSNU para mandatos de 9 anos (renovação de 1/3 a cada 3 anos, permitida reeleição).",
       ],
       bulletPoints: [
         {
           label: "Competência Contenciosa da CIJ (Art. 34 do Estatuto)",
-          text: "SOMENTE ESTADOS podem ser partes em processos contenciosos perante a CIJ! Indivíduos, empresas e Organizações Internacionais NÃO podem litigar como autor ou réu na CIJ. A sentença é definitiva, inapelável e obrigatória apenas entre as partes e para o caso específico (Art. 59 do Estatuto — sem efeito erga omnes automático).",
+          text: "SOMENTE ESTADOS podem ser partes em processos contenciosos perante a CIJ! Indivíduos, empresas e Organizações Internacionais NÃO podem litigar como autor ou réu na CIJ. A sentença é definitiva, inapelável e obrigatória apenas entre as partes e para o caso específico (Art. 59 do Estatuto, sem efeito erga omnes automático).",
         },
         {
           label: "Como um Estado aceita a jurisdição da CIJ (Art. 36)",
-          text: "(a) Compromisso especial pós-conflito; (b) Cláusula compromissória em tratado vigente; (c) Cláusula Facultativa de Jurisdição Obrigatória — Art. 36(2) (também chamada 'Cláusula Raul Fernandes', idealizada pelo jurista brasileiro: o Estado declara unilateralmente aceitar a jurisdição da CIJ sob condição de reciprocidade — nota: o Brasil atualmente NÃO adota a cláusula facultativa); (d) Forum prorogatum (aceitação tácita/posterior pelo réu).",
+          text: "(a) Compromisso especial pós-conflito; (b) Cláusula compromissória em tratado vigente; (c) Cláusula Facultativa de Jurisdição Obrigatória (Art. 36.2) (também chamada 'Cláusula Raul Fernandes', idealizada pelo jurista brasileiro: o Estado declara unilateralmente aceitar a jurisdição da CIJ sob condição de reciprocidade, nota: o Brasil atualmente NÃO adota a cláusula facultativa); (d) Forum prorogatum (aceitação tácita/posterior pelo réu).",
         },
         {
           label: "Competência Consultiva da CIJ (Art. 96 Carta da ONU)",
@@ -381,12 +381,12 @@ export const dipConflitosModule: StudyModule = {
         },
         {
           label: "Outros Tribunais Internacionais (Cuidado para não confundir!)",
-          text: "• TIDM (Hamburgo): Tribunal Internacional do Direito do Mar (Convenção de Montego Bay, 1982). • OSC/OMC: controvérsias comerciais interestatais. • Corte Interamericana de Direitos Humanos (San José): violações de direitos humanos imputadas a Estados. • Tribunal Penal Internacional — TPI (Estatuto de Roma, Haia): julga INDIVÍDUOS por genocídio, crimes contra a humanidade, crimes de guerra e agressão — NÃO resolve conflitos entre Estados!",
+          text: "• TIDM (Hamburgo): Tribunal Internacional do Direito do Mar (Convenção de Montego Bay, 1982). • OSC/OMC: controvérsias comerciais interestatais. • Corte Interamericana de Direitos Humanos (San José): violações de direitos humanos imputadas a Estados. • Tribunal Penal Internacional (TPI, Estatuto de Roma, Haia): julga INDIVÍDUOS por genocídio, crimes contra a humanidade, crimes de guerra e agressão, NÃO resolve conflitos entre Estados!",
         },
       ],
       articles: [
         "Arts. 34, 36(2), 38 e 59 Estatuto da CIJ",
-        "Art. 92–96 Carta da ONU",
+        "Art. 92 a 96 Carta da ONU",
         "Convenções de Haia de 1899 e 1907 (CPA)",
       ],
       callout: {
@@ -402,7 +402,7 @@ export const dipConflitosModule: StudyModule = {
       summary:
         "Medidas de pressão unilateral sem uso de força armada: retorsão, represália (contramedidas), embargo e boicote.",
       paragraphs: [
-        "Embora distintos dos meios propriamente pacíficos do Art. 33, os manuais de Direito Internacional Público estudam os meios coercitivos (ou compulsórios) sem emprego de força armada logo após o tema — e as provas adoram misturá-los nas alternativas!",
+        "Embora distintos dos meios propriamente pacíficos do Art. 33, os manuais de Direito Internacional Público estudam os meios coercitivos (ou compulsórios) sem emprego de força armada logo após o tema, e as provas adoram misturá-los nas alternativas!",
       ],
       bulletPoints: [
         {
@@ -419,10 +419,10 @@ export const dipConflitosModule: StudyModule = {
         },
         {
           label: "Boicote",
-          text: "Interrupção deliberada de relações comerciais, esportivas ou culturais — tradicionalmente iniciada por particulares/sociedade civil, mas podendo ser estimulada pelo Estado.",
+          text: "Interrupção deliberada de relações comerciais, esportivas ou culturais: tradicionalmente iniciada por particulares/sociedade civil, mas podendo ser estimulada pelo Estado.",
         },
       ],
-      articles: ["Arts. 49–54 Projeto da CDI sobre Responsabilidade Internacional dos Estados"],
+      articles: ["Arts. 49 a 54 Projeto da CDI sobre Responsabilidade Internacional dos Estados"],
     },
   ],
   cases: [
@@ -485,7 +485,7 @@ export const dipConflitosModule: StudyModule = {
       title: "Conflito do Canal de Beagle (Argentina × Chile)",
       subtitle: "De laudo arbitral rejeitado à mediação papal histórica que evitou uma guerra",
       category: "Mediação",
-      year: "1977–1984",
+      year: "1977 a 1984",
       organ: "Mediação da Santa Sé (Papa João Paulo II / Cardeal Antonio Samorè)",
       parties: "Argentina × Chile",
       facts:
@@ -495,7 +495,7 @@ export const dipConflitosModule: StudyModule = {
       decision:
         "No último instante (dezembro de 1978), os dois países aceitaram a MEDIAÇÃO do Papa João Paulo II (Ato de Montevidéu). A Santa Sé participou ativamente das negociações e formulou uma proposta equilibrada: confirmou a soberania chilena sobre as ilhas, mas reduziu drasticamente a projeção marítima chilena no Atlântico em favor da Argentina (princípio bioceânico). Após plebiscito na Argentina, ambos assinaram o Tratado de Paz e Amizade de 1984.",
       examTakeaway:
-        "Exemplo perfeito de MEDIAÇÃO (o mediador atuou ativamente e propôs a fórmula concreta do acordo, diferente dos meros bons ofícios) — e mostra como os meios pacíficos podem ser combinados sucessivamente!",
+        "Exemplo perfeito de MEDIAÇÃO (o mediador atuou ativamente e propôs a fórmula concreta do acordo, diferente dos meros bons ofícios), e mostra como os meios pacíficos podem ser combinados sucessivamente!",
       articles: ["Art. 33 Carta da ONU (Mediação)"],
     },
     {
@@ -503,7 +503,7 @@ export const dipConflitosModule: StudyModule = {
       title: "Incidente de Dogger Bank (Reino Unido × Rússia)",
       subtitle: "O exemplo clássico de Comissão de Inquérito (Investigação / Fact-finding)",
       category: "Inquérito / Investigação",
-      year: "1904–1905",
+      year: "1904 a 1905",
       organ: "Comissão Internacional de Inquérito (Convenção de Haia de 1899)",
       parties: "Reino Unido × Império Russo",
       facts:
@@ -539,8 +539,8 @@ export const dipConflitosModule: StudyModule = {
     title: "Resumo Relâmpago para Revisar Antes da Prova",
     points: [
       "Art. 2º, §3º (dever pacífico) + Art. 2º, §4º (proíbe uso da força) + Art. 33 (rol exemplificativo e livre escolha dos meios).",
-      "Meios Diplomáticos (NÃO vinculantes): Negociação (sem 3º), Bons Ofícios (3º só aproxima), Mediação (3º participa e propõe), Inquérito (apenas apura FATOS — ex: Dogger Bank), Conciliação (fatos + direito + relatório não vinculante).",
-      "Meios Jurisdicionais (VINCULANTES): Arbitragem (árbitros escolhidos pelas partes, laudo obrigatório — ex: Questão de Palmas) e Solução Judicial (cortes permanentes — ex: CIJ em Corfu e Nicarágua).",
+      "Meios Diplomáticos (NÃO vinculantes): Negociação (sem 3º), Bons Ofícios (3º só aproxima), Mediação (3º participa e propõe), Inquérito (apenas apura FATOS, ex: Dogger Bank), Conciliação (fatos + direito + relatório não vinculante).",
+      "Meios Jurisdicionais (VINCULANTES): Arbitragem (árbitros escolhidos pelas partes, laudo obrigatório, ex: Questão de Palmas) e Solução Judicial (cortes permanentes, ex: CIJ em Corfu e Nicarágua).",
       "CIJ (Haia, órgão da ONU): 15 juízes; contencioso SÓ PARA ESTADOS; consultivo SÓ para órgãos/agências da ONU; Cláusula Facultativa = Art. 36(2) (Cláusula Raul Fernandes).",
       "TPI julga INDIVÍDUOS por crimes internacionais; CIJ julga ESTADOS. Retorsão = ato inamistoso LÍCITO; Represália/Contramedida = ato em tese ILÍCITO justificado por ilícito anterior (sem uso da força!).",
     ],

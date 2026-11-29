@@ -9,7 +9,6 @@ import {
   CheckSquare,
   FileCheck2,
   Globe2,
-  Heart,
   Home,
   Menu,
   Moon,
@@ -63,7 +62,7 @@ const NAV_GROUPS: { title: string; accent: string; items: NavItem[] }[] = [
     ],
   },
   {
-    title: "Sucessões — Partilha",
+    title: "Sucessões: Partilha",
     accent: "text-rose-dust",
     items: [
       {
@@ -126,9 +125,7 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
         >
           <div className="relative flex size-11 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm ring-1 ring-gold/40">
             <Scale className="size-5 text-primary-foreground" />
-            <span className="absolute -right-1 -top-1 flex size-4 items-center justify-center rounded-full bg-gold text-[9px] text-white shadow-xs">
-              ✦
-            </span>
+            <span className="absolute -right-1 -top-1 size-3 rounded-full bg-gold ring-2 ring-card shadow-xs" />
           </div>
           <div className="min-w-0">
             <p className="font-serif text-xl font-bold tracking-tight text-foreground leading-none">
@@ -249,8 +246,8 @@ function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
               <p className="mt-1 text-[10px] text-muted-foreground">Simulados</p>
             </div>
           </div>
-          <p className="mt-3 flex items-center justify-center gap-1.5 text-[11px] text-muted-foreground">
-            Feito com <Heart className="size-3 fill-rose-dust text-rose-dust" /> para a Mona
+          <p className="mt-3 text-center text-[11px] text-muted-foreground">
+            Progresso salvo neste dispositivo
           </p>
         </div>
       </div>

@@ -34,7 +34,7 @@ export const dipQuestions: QuizQuestion[] = [
       "Determinado Estado-Membro da OMC reduz a alíquota do imposto de importação sobre café originário do País X de 15% para 5%, mas mantém a alíquota de 15% para o café similar proveniente do País Y (também Membro da OMC), inexistindo acordo regional de integração ou regime preferencial aplicável. Essa medida viola diretamente o princípio do(a):",
     options: [
       "Tratamento Nacional (Art. III do GATT).",
-      "Cláusula da Nação Mais Favorecida — NMF (Art. I do GATT).",
+      "Cláusula da Nação Mais Favorecida (NMF, Art. I do GATT).",
       "Transparência Regulatória (Art. X do GATT).",
       "Proibição de Subsídios à Exportação (Art. XVI do GATT).",
     ],
@@ -42,7 +42,7 @@ export const dipQuestions: QuizQuestion[] = [
     explanation:
       "A Cláusula da Nação Mais Favorecida (Art. I do GATT) impõe a não-discriminação EXTERNA entre parceiros comerciais: qualquer vantagem tarifária concedida a um país deve ser estendida imediata e incondicionalmente aos produtos similares de todos os demais Membros da OMC (salvo exceções como blocos regionais do Art. XXIV ou SGP).",
     wrongReasons:
-      "Tratamento Nacional (Art. III) compara produto importado já internalizado com o produto nacional — aqui a discriminação ocorreu NA FRONTEIRA entre dois países estrangeiros (X e Y).",
+      "Tratamento Nacional (Art. III) compara produto importado já internalizado com o produto nacional: aqui a discriminação ocorreu NA FRONTEIRA entre dois países estrangeiros (X e Y).",
     articles: ["Art. I do GATT (NMF)"],
     examTip: "Discriminação entre Estrangeiro A × Estrangeiro B na fronteira = NMF (Art. I).",
   },
@@ -133,7 +133,7 @@ export const dipQuestions: QuizQuestion[] = [
     topicLabel: "GATT / OMC",
     difficulty: "Intermediária",
     statement:
-      "No famoso Caso dos Pneus Reformados (DS332 — União Europeia × Brasil), julgado no Órgão de Solução de Controvérsias da OMC, o Órgão de Apelação concluiu que a proibição brasileira à importação de pneus recauchutados:",
+      "No famoso Caso dos Pneus Reformados (DS332: União Europeia × Brasil), julgado no Órgão de Solução de Controvérsias da OMC, o Órgão de Apelação concluiu que a proibição brasileira à importação de pneus recauchutados:",
     options: [
       "Não se enquadrava na alínea (b) do Art. XX do GATT, pois a OMC não reconhece argumentos ambientais ou sanitários como exceções ao livre comércio.",
       "Era legítima e necessária em princípio sob o Art. XX(b) (proteção da saúde humana e do meio ambiente), mas foi condenada no teste do chapeau do Art. XX em razão de discriminação arbitrária decorrente da exceção concedida ao Mercosul e de liminares judiciais.",
@@ -142,7 +142,7 @@ export const dipQuestions: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "No DS332 (Pneus Reformados), a OMC aplicou o teste em duas etapas do Art. XX: (1) reconheceu que proibir pneus reformados contribuía legitimamente para reduzir resíduos, dengue e incêndios tóxicos — logo, passou pelo Art. XX(b); (2) porém, reprovou a aplicação no chapeau do Art. XX porque a exceção ao Mercosul (e liminares internas) gerava discriminação desvinculada da finalidade ambiental.",
+      "No DS332 (Pneus Reformados), a OMC aplicou o teste em duas etapas do Art. XX: (1) reconheceu que proibir pneus reformados contribuía legitimamente para reduzir resíduos, dengue e incêndios tóxicos: logo, passou pelo Art. XX(b); (2) porém, reprovou a aplicação no chapeau do Art. XX porque a exceção ao Mercosul (e liminares internas) gerava discriminação desvinculada da finalidade ambiental.",
     articles: ["Art. XI GATT", "Art. XX(b) GATT", "Chapeau do Art. XX"],
     examTip: "Lembre sempre dos 2 passos do Art. XX: 1º Alínea (Brasil passou!) → 2º Chapeau (Brasil caiu por causa da exceção do Mercosul!).",
   },
@@ -156,7 +156,7 @@ export const dipQuestions: QuizQuestion[] = [
       "No Órgão de Solução de Controvérsias (OSC) da OMC, qual mecanismo processual superou a principal fraqueza do antigo sistema do GATT 1947 e garantiu a efetividade da adoção dos relatórios de Painéis e do Órgão de Apelação?",
     options: [
       "A regra do consenso positivo, que exige concordância expressa do país derrotado para validar a condenação.",
-      "A regra do consenso negativo (ou invertido), segundo a qual o relatório é automaticamente adotado pelo OSC, salvo se TODOS os Membros — inclusive a parte vencedora — decidirem consensualmente rejeitá-lo.",
+      "A regra do consenso negativo (ou invertido), segundo a qual o relatório é automaticamente adotado pelo OSC, salvo se TODOS os Membros, inclusive a parte vencedora, decidirem consensualmente rejeitá-lo.",
       "O poder de veto permanente atribuído aos cinco membros permanentes do Conselho de Segurança da ONU.",
       "A possibilidade de empresas privadas executarem diretamente o patrimônio do Estado condenado perante a OMC.",
     ],
@@ -172,16 +172,16 @@ export const dipQuestions: QuizQuestion[] = [
     topicLabel: "GATT / OMC",
     difficulty: "Difícil",
     statement:
-      "No Contencioso do Algodão (DS267 — Brasil × Estados Unidos), diante da resistência norte-americana em eliminar subsídios agrícolas considerados ilegais pela OMC, o Brasil obteve autorização histórica do OSC para aplicar uma medida excepcional prevista no Art. 22.3 do DSU. Trata-se da:",
+      "No Contencioso do Algodão (DS267: Brasil × Estados Unidos), diante da resistência norte-americana em eliminar subsídios agrícolas considerados ilegais pela OMC, o Brasil obteve autorização histórica do OSC para aplicar uma medida excepcional prevista no Art. 22.3 do DSU. Trata-se da:",
     options: [
       "Expulsão definitiva dos Estados Unidos da Organização Mundial do Comércio.",
-      "Retaliação cruzada, permitindo suspender obrigações em setores diversos daquele em que ocorreu a violação (como propriedade intelectual — TRIPS — e serviços).",
+      "Retaliação cruzada, permitindo suspender obrigações em setores diversos daquele em que ocorreu a violação (como propriedade intelectual, TRIPS, e serviços).",
       "Intervenção militar autorizada pelo Órgão de Apelação da OMC.",
       "Aplicação de tarifas acima do teto consolidado contra todos os países da União Europeia solidariamente.",
     ],
     correctIndex: 1,
     explanation:
-      "A retaliação cruzada (Art. 22.3 do DSU) permite ao Estado vencedor, quando a retaliação apenas no setor de bens seria ineficaz ou prejudicial à própria economia, suspender concessões em outros acordos da OMC — no Caso do Algodão, o Brasil foi autorizado a retaliar em TRIPS (propriedade intelectual) e serviços, o que forçou os EUA a celebrarem acordo.",
+      "A retaliação cruzada (Art. 22.3 do DSU) permite ao Estado vencedor, quando a retaliação apenas no setor de bens seria ineficaz ou prejudicial à própria economia, suspender concessões em outros acordos da OMC, no Caso do Algodão, o Brasil foi autorizado a retaliar em TRIPS (propriedade intelectual) e serviços, o que forçou os EUA a celebrarem acordo.",
     articles: ["Art. 22.3 do ESC / DSU", "Acordo SMC"],
   },
   {
@@ -191,7 +191,7 @@ export const dipQuestions: QuizQuestion[] = [
     topicLabel: "GATT / OMC",
     difficulty: "Difícil",
     statement:
-      "No Caso Camarões–Tartarugas (DS58), apreciado pelo Órgão de Apelação da OMC, firmou-se importante precedente sobre o Art. XX(g) do GATT ao decidir-se que:",
+      "No Caso Camarões-Tartarugas (DS58), apreciado pelo Órgão de Apelação da OMC, firmou-se importante precedente sobre o Art. XX(g) do GATT ao decidir-se que:",
     options: [
       "Apenas recursos minerais e fósseis (como petróleo e carvão) podem ser enquadrados como 'recursos naturais exauríveis', excluindo-se animais marinhos.",
       "A expressão 'recursos naturais exauríveis' deve ser interpretada de maneira evolutiva, abrangendo recursos vivos como tartarugas marinhas; porém, medidas unilaterais rígidas e discriminatórias falham no teste do chapeau do Art. XX.",
@@ -200,7 +200,7 @@ export const dipQuestions: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Em Camarões–Tartarugas (1998), o Órgão de Apelação adotou interpretação evolutiva à luz do desenvolvimento sustentável: recursos vivos ameaçados (tartarugas) são recursos naturais exauríveis (Art. XX, g). Contudo, condenou os EUA no chapeau por imporem exigência unilateral inflexível sem negociação multilateral equânime.",
+      "Em Camarões-Tartarugas (1998), o Órgão de Apelação adotou interpretação evolutiva à luz do desenvolvimento sustentável: recursos vivos ameaçados (tartarugas) são recursos naturais exauríveis (Art. XX, g). Contudo, condenou os EUA no chapeau por imporem exigência unilateral inflexível sem negociação multilateral equânime.",
     articles: ["Art. XX(g) GATT", "Chapeau do Art. XX"],
   },
 
@@ -260,7 +260,7 @@ export const dipQuestions: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Ambos são meios diplomáticos (NÃO vinculantes). A diferença central está no objeto: o INQUÉRITO (fact-finding — ex.: Incidente de Dogger Bank) restringe-se à elucidação objetiva de fatos controversos; já a CONCILIAÇÃO examina os aspectos fáticos e jurídicos do litígio e apresenta um relatório propondo uma solução (que, todavia, não obriga juridicamente as partes).",
+      "Ambos são meios diplomáticos (NÃO vinculantes). A diferença central está no objeto: o INQUÉRITO (fact-finding, ex.: Incidente de Dogger Bank) restringe-se à elucidação objetiva de fatos controversos; já a CONCILIAÇÃO examina os aspectos fáticos e jurídicos do litígio e apresenta um relatório propondo uma solução (que, todavia, não obriga juridicamente as partes).",
     articles: ["Art. 33 Carta da ONU"],
   },
   {
@@ -279,7 +279,7 @@ export const dipQuestions: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "O Conflito do Canal de Beagle (Argentina × Chile, 1978–1984) é o paradigma latino-americano de MEDIAÇÃO internacional: após o impasse no laudo arbitral britânico, a Santa Sé atuou ativamente como mediadora e propôs a fórmula de equilíbrio territorial/marítimo que evitou a guerra.",
+      "O Conflito do Canal de Beagle (Argentina × Chile, 1978 a 1984) é o paradigma latino-americano de MEDIAÇÃO internacional: após o impasse no laudo arbitral britânico, a Santa Sé atuou ativamente como mediadora e propôs a fórmula de equilíbrio territorial/marítimo que evitou a guerra.",
     articles: ["Art. 33 Carta da ONU (Mediação)"],
   },
   {
@@ -298,7 +298,7 @@ export const dipQuestions: QuizQuestion[] = [
     ],
     correctIndex: 2,
     explanation:
-      "A Questão de Palmas/Missões (1895) — assim como a Questão do Amapá (1900) e do Pirara (1904) — foi resolvida por ARBITRAGEM internacional, meio jurisdicional no qual as partes escolhem o árbitro e se comprometem a cumprir o laudo arbitral (obrigatório e definitivo).",
+      "A Questão de Palmas/Missões (1895), assim como a Questão do Amapá (1900) e do Pirara (1904), foi resolvida por ARBITRAGEM internacional, meio jurisdicional no qual as partes escolhem o árbitro e se comprometem a cumprir o laudo arbitral (obrigatório e definitivo).",
     articles: ["Art. 33 Carta da ONU (Arbitragem)"],
   },
   {
@@ -356,7 +356,7 @@ export const dipQuestions: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Em Nicarágua × EUA (1986), a CIJ consagrou que normas presentes em tratados (como a Carta da ONU) podem existir paralelamente como Direito Internacional Costumeiro. Condenou os EUA por violarem a não-intervenção e a proibição do uso da força, esclarecendo que a legítima defesa (Art. 51) exige um 'ataque armado' efetivo — o que não se confunde com mero auxílio logístico/armas a rebeldes. Ademais, a revelia do réu (Art. 53 do Estatuto) não impede o julgamento.",
+      "Em Nicarágua × EUA (1986), a CIJ consagrou que normas presentes em tratados (como a Carta da ONU) podem existir paralelamente como Direito Internacional Costumeiro. Condenou os EUA por violarem a não-intervenção e a proibição do uso da força, esclarecendo que a legítima defesa (Art. 51) exige um 'ataque armado' efetivo, o que não se confunde com mero auxílio logístico/armas a rebeldes. Ademais, a revelia do réu (Art. 53 do Estatuto) não impede o julgamento.",
     articles: ["Art. 2º, §4º e Art. 51 Carta da ONU", "Art. 36(2), 38 e 53 Estatuto da CIJ"],
   },
   {
@@ -366,7 +366,7 @@ export const dipQuestions: QuizQuestion[] = [
     topicLabel: "Resolução Pacífica",
     difficulty: "Intermediária",
     statement:
-      "O Incidente de Dogger Bank (1904–1905), envolvendo disparos acidentais da esquadra russa contra barcos pesqueiros britânicos no Mar do Norte, é citado pela doutrina de Direito Internacional Público como o marco inaugural do uso bem-sucedido de qual meio pacífico?",
+      "O Incidente de Dogger Bank (1904 a 1905), envolvendo disparos acidentais da esquadra russa contra barcos pesqueiros britânicos no Mar do Norte, é citado pela doutrina de Direito Internacional Público como o marco inaugural do uso bem-sucedido de qual meio pacífico?",
     options: [
       "Comissão Internacional de Inquérito (Investigação), prevista na Convenção de Haia de 1899.",
       "Cláusula Facultativa de Jurisdição Obrigatória da CIJ.",
@@ -375,7 +375,7 @@ export const dipQuestions: QuizQuestion[] = [
     ],
     correctIndex: 0,
     explanation:
-      "O Caso Dogger Bank (1904–1905) é o exemplo clássico de Comissão Internacional de Inquérito (fact-finding): apurou objetivamente os fatos do ataque naval, evitando uma guerra entre Reino Unido e Rússia e viabilizando indenização diplomática.",
+      "O Caso Dogger Bank (1904 a 1905) é o exemplo clássico de Comissão Internacional de Inquérito (fact-finding): apurou objetivamente os fatos do ataque naval, evitando uma guerra entre Reino Unido e Rússia e viabilizando indenização diplomática.",
     articles: ["Convenção de Haia de 1899", "Art. 33 Carta da ONU (Inquérito)"],
   },
   {
@@ -395,7 +395,7 @@ export const dipQuestions: QuizQuestion[] = [
     correctIndex: 1,
     explanation:
       "Essa distinção cai muito em múltipla escolha! RETORSÃO = ato duro/inamistoso, mas plenamente LÍCITO (ex.: expulsar diplomatas, cortar relações diplomáticas). REPRESÁLIA (hoje denominada CONTRAMEDIDA pela CDI) = ato que normalmente violaria obrigação internacional, mas se torna legítimo como resposta proporcional e temporária a um ilícito anterior do Estado-alvo, sendo hoje absolutamente proibido o uso de força armada.",
-    articles: ["Arts. 49–54 Projeto da CDI sobre Responsabilidade Estatal"],
+    articles: ["Arts. 49 a 54 Projeto da CDI sobre Responsabilidade Estatal"],
     examTip: "Retorsão = ato LÍCITO (inamistoso). Represália/Contramedida = ato em tese ILÍCITO em resposta a ilícito prévio (sem força armada!).",
   },
 ];

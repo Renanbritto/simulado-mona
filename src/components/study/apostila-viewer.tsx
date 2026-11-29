@@ -222,7 +222,7 @@ export function ApostilaViewer({
       <div className="rounded-2xl border border-border/80 bg-card/85 p-4">
         <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-2.5 flex items-center gap-1.5">
           <Bookmark className="size-3.5 text-gold" />
-          Sumário rápido — toque para ir direto ao capítulo
+          Sumário rápido: toque para ir direto ao capítulo
         </p>
         <div className="flex flex-wrap gap-2">
           {moduleData.sections.map((sec) => {

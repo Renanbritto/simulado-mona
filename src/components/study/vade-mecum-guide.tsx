@@ -85,7 +85,7 @@ export function VadeMecumGuide() {
               </Badge>
             </div>
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-foreground">
-              Guia de Marcação do Vade Mecum — Partilha de Bens
+              Guia de Marcação do Vade Mecum: Partilha de Bens
             </h2>
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
               Abra seu Vade Mecum físico e vá marcando cada artigo abaixo com a cor sugerida. Toque na
@@ -186,7 +186,7 @@ export function VadeMecumGuide() {
                     <ul className="space-y-1.5 text-sm text-foreground/90">
                       {VADE_MARKING_RULES.allowed.map((r, i) => (
                         <li key={i} className="flex items-start gap-2">
-                          <span className="text-sage font-bold">✓</span>
+                          <CheckCircle2 className="size-4 text-sage shrink-0 mt-0.5" />
                           <span>{r}</span>
                         </li>
                       ))}
@@ -199,7 +199,7 @@ export function VadeMecumGuide() {
                     <ul className="space-y-1.5 text-sm text-foreground/90">
                       {VADE_MARKING_RULES.forbidden.map((r, i) => (
                         <li key={i} className="flex items-start gap-2">
-                          <span className="text-destructive font-bold">✕</span>
+                          <XCircle className="size-4 text-destructive shrink-0 mt-0.5" />
                           <span>{r}</span>
                         </li>
                       ))}

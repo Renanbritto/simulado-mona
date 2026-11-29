@@ -514,10 +514,10 @@ export function QuizEngine({
 
   const feedbackMessage =
     pct >= 80
-      ? "Arrasou demais, Mona! Desempenho de quem vai gabaritar a prova!"
+      ? "Excelente resultado! Desempenho de quem está pronto para gabaritar a prova!"
       : pct >= 60
         ? "Ótimo ritmo! Dê uma olhada rápida nos itens errados abaixo para fechar 100%."
-        : "Excelente treino — cada erro revisado aqui é um ponto garantido no dia da prova!";
+        : "Excelente treino: cada erro revisado aqui é um ponto garantido no dia da prova!";
 
   return (
     <div className="space-y-6">

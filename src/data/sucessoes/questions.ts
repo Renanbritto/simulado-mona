@@ -37,7 +37,7 @@ export const sucessoesQuestions: QuizQuestion[] = [
     ],
     correctIndex: 2,
     explanation:
-      "Na separação convencional, o cônjuge CONCORRE com os descendentes em todos os bens (Art. 1.829, I CC — o inciso só exclui a separação OBRIGATÓRIA!). Como Paula é mãe dos 4 filhos (filhos comuns), aplica-se a reserva da quarta parte do Art. 1.832 CC: ela recebe 1/4 (R$ 200.000) em vez de 1/5 (R$ 160.000), e os R$ 600.000 restantes ficam divididos em R$ 150.000 para cada filho.",
+      "Na separação convencional, o cônjuge CONCORRE com os descendentes em todos os bens (Art. 1.829, I CC, o inciso só exclui a separação OBRIGATÓRIA!). Como Paula é mãe dos 4 filhos (filhos comuns), aplica-se a reserva da quarta parte do Art. 1.832 CC: ela recebe 1/4 (R$ 200.000) em vez de 1/5 (R$ 160.000), e os R$ 600.000 restantes ficam divididos em R$ 150.000 para cada filho.",
     articles: ["Art. 1.829, I CC", "Art. 1.832 CC"],
     examTip: "Atenção no Vade: Art. 1.829, I exclui separação OBRIGATÓRIA (não a convencional!). E Art. 1.832 garante 1/4 a partir de 4 filhos comuns.",
   },
@@ -145,7 +145,7 @@ export const sucessoesQuestions: QuizQuestion[] = [
     topicLabel: "Sonegados",
     difficulty: "Básica",
     statement:
-      "Durante o inventário de seu pai, Ricardo — que atua como inventariante e também é herdeiro — omite dolosamente na declaração de bens um imóvel de alto valor que estava sob sua posse, encerrando a descrição com a afirmação de inexistirem outros bens. Comprovada a sonegação, qual a consequência jurídica prevista nos Arts. 1.992 e 1.993 do Código Civil?",
+      "Durante o inventário de seu pai, Ricardo, que atua como inventariante e também é herdeiro, omite dolosamente na declaração de bens um imóvel de alto valor que estava sob sua posse, encerrando a descrição com a afirmação de inexistirem outros bens. Comprovada a sonegação, qual a consequência jurídica prevista nos Arts. 1.992 e 1.993 do Código Civil?",
     options: [
       "Apenas multa pecuniária de 10% sobre o valor do bem, mantendo-se seu quinhão intacto.",
       "Ricardo perde o direito que lhe cabia sobre o bem sonegado e, por ser inventariante, será também removido da inventariança.",
@@ -173,7 +173,7 @@ export const sucessoesQuestions: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Regra especialíssima que despenca em prova: o prazo decadencial para anular partilha amigável (dolo, coação, erro essencial ou intervenção de incapaz) é de apenas 1 ANO (Art. 2.027, par. único CC e Art. 657, par. único CPC) — e NÃO de 4 anos! Como já se passaram 15 meses, houve decadência.",
+      "Regra especialíssima que despenca em prova: o prazo decadencial para anular partilha amigável (dolo, coação, erro essencial ou intervenção de incapaz) é de apenas 1 ANO (Art. 2.027, par. único CC e Art. 657, par. único CPC), e NÃO de 4 anos! Como já se passaram 15 meses, houve decadência.",
     articles: ["Art. 2.027, par. único CC", "Art. 657, par. único CPC"],
     examTip: "Partilha AMIGÁVEL = Anulatória em 1 ANO (Art. 2.027 CC / 657 CPC). Partilha JUDICIAL por sentença = Rescisória em 2 ANOS (Art. 658 e 975 CPC).",
   },
@@ -231,7 +231,7 @@ export const sucessoesQuestions: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "Pelo Art. 2.024 CC, os coerdeiros são RECIPROCAMENTE obrigados a indenizar-se no caso de evicção dos bens aquinhoados (só cessa se houver convenção contrária, culpa do evicto ou fato posterior à partilha — Art. 2.025). Pelo Art. 2.026, o valor da perda é rateado entre todos proporcionalmente às quotas (no exemplo, cada um dos 4 suporta R$ 50.000 de redução, então os 3 irmãos indenizam R$ 50.000 cada a Daniela, totalizando R$ 150.000).",
+      "Pelo Art. 2.024 CC, os coerdeiros são RECIPROCAMENTE obrigados a indenizar-se no caso de evicção dos bens aquinhoados (só cessa se houver convenção contrária, culpa do evicto ou fato posterior à partilha, Art. 2.025). Pelo Art. 2.026, o valor da perda é rateado entre todos proporcionalmente às quotas (no exemplo, cada um dos 4 suporta R$ 50.000 de redução, então os 3 irmãos indenizam R$ 50.000 cada a Daniela, totalizando R$ 150.000).",
     articles: ["Arts. 2.024, 2.025 e 2.026 CC"],
   },
   {
@@ -269,7 +269,7 @@ export const sucessoesQuestions: QuizQuestion[] = [
     ],
     correctIndex: 1,
     explanation:
-      "A Resolução CNJ nº 571/2024 modernizou a Res. 35/2007 permitindo inventário extrajudicial com menores/incapazes desde que: (1) consenso entre os interessados; (2) assistência de advogado (sempre obrigatória — Art. 610, §2º CPC); (3) pagamento do quinhão do incapaz em parte ideal em cada bem inventariado; e (4) manifestação favorável do Ministério Público. Além disso, a escritura independe de homologação judicial (Art. 610, §1º CPC).",
+      "A Resolução CNJ nº 571/2024 modernizou a Res. 35/2007 permitindo inventário extrajudicial com menores/incapazes desde que: (1) consenso entre os interessados; (2) assistência de advogado (sempre obrigatória, Art. 610, §2º CPC); (3) pagamento do quinhão do incapaz em parte ideal em cada bem inventariado; e (4) manifestação favorável do Ministério Público. Além disso, a escritura independe de homologação judicial (Art. 610, §1º CPC).",
     articles: ["Art. 610, §§ 1º e 2º CPC", "Resolução CNJ nº 571/2024"],
   },
   {

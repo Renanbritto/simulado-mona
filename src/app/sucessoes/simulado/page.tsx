@@ -52,7 +52,7 @@ export default function SucessoesSimuladoPage() {
   return (
     <QuizEngine
       subject="sucessoes"
-      title="Simulado — Sucessões (Partilha de Bens)"
+      title="Simulado: Sucessões (Partilha de Bens)"
       subtitle="Pratique com o seu Vade Mecum aberto ao lado! Cada questão indica exatamente os artigos do CC, CPC e entendimentos do STF/CNJ que fundamentam a resposta."
       questions={sucessoesQuestions}
       presets={SUCESSOES_PRESETS}

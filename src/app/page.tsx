@@ -11,7 +11,6 @@ import {
   FileCheck2,
   FileDown,
   Globe2,
-  Heart,
   Scale,
   ScrollText,
   Sparkles,
@@ -93,18 +92,17 @@ export default function HomePage() {
         <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="space-y-3 max-w-2xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-gold/35 bg-card/85 px-3.5 py-1 text-xs font-semibold text-wine shadow-xs">
-              <Heart className="size-3.5 fill-rose-dust text-rose-dust" />
-              Feito especialmente para você, Mona
+              <Scale className="size-3.5 text-primary" />
+              Plataforma de Estudos Jurídicos
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-foreground leading-tight">
-              Seu caderno de estudos para gabaritar{" "}
+              Caderno de estudos para gabaritar{" "}
               <span className="text-primary">DIP</span> e{" "}
               <span className="text-primary">Sucessões</span>.
             </h2>
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
               Apostilas com casos práticos, simulados no formato da prova, guia colorido de artigos
-              para marcar no seu Vade Mecum e exportação em PDF com 1 toque. Tudo para o amor da
-              minha vida mandar bem na prova 🤍
+              para marcar no Vade Mecum e exportação em PDF com 1 toque.
             </p>
           </div>
 
@@ -124,7 +122,7 @@ export default function HomePage() {
             <div className="rounded-2xl border border-border/80 bg-card/90 p-2.5 sm:p-3.5 flex md:items-center md:justify-between flex-col md:flex-row gap-0.5 sm:gap-1 text-center md:text-left">
               <span className="text-[11px] sm:text-xs text-muted-foreground">Melhor DIP</span>
               <span className="font-serif text-lg sm:text-xl font-bold text-sage">
-                {bestDipScore > 0 ? `${bestDipScore}%` : "—"}
+                {bestDipScore > 0 ? `${bestDipScore}%` : "-"}
               </span>
             </div>
           </div>
@@ -190,7 +188,7 @@ export default function HomePage() {
           </CardContent>
         </Card>
 
-        {/* Card 2: Direito das Sucessões — Partilha */}
+        {/* Card 2: Direito das Sucessões: Partilha */}
         <Card className="relative overflow-hidden border-t-4 border-t-gold flex flex-col justify-between">
           <CardHeader className="space-y-3">
             <div className="flex items-center justify-between gap-2">
@@ -208,8 +206,8 @@ export default function HomePage() {
               </CardDescription>
             </div>
             <div className="flex flex-wrap gap-1.5">
-              <Badge variant="wine">CC 1.829–2.027</Badge>
-              <Badge variant="blue">CPC 610–673</Badge>
+              <Badge variant="wine">CC 1.829 a 2.027</Badge>
+              <Badge variant="blue">CPC 610 a 673</Badge>
               <Badge variant="gold">26 Artigos Vade</Badge>
               <Badge variant="sage">Simulador R$</Badge>
             </div>
@@ -288,7 +286,7 @@ export default function HomePage() {
             </h3>
           </div>
           <p className="text-xs sm:text-sm text-muted-foreground">
-            PDFs vetoriais A4 com texto selecionável — baixe com 1 toque no tablet.
+            PDFs vetoriais A4 com texto selecionável, prontos para baixar com 1 toque.
           </p>
         </div>
 

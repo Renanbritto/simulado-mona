@@ -172,7 +172,7 @@ export function PartilhaSimulator() {
     if (relationship === "uniao_estavel") {
       articles.push("STF Temas 498 e 809 (Companheiro = Cônjuge)");
       notes.push(
-        "União estável equiparada ao casamento na sucessão (inconstitucionalidade do Art. 1.790 CC — STF RE 878.694 e RE 646.721)."
+        "União estável equiparada ao casamento na sucessão (inconstitucionalidade do Art. 1.790 CC, STF RE 878.694 e RE 646.721)."
       );
     }
 
@@ -242,7 +242,7 @@ export function PartilhaSimulator() {
             );
           } else if (safeExclusiveKids > 0 && safeCommonKids === 0) {
             notes.push(
-              "Filhos exclusivos do falecido: sem reserva de 1/4 — divisão igualitária por cabeça (Art. 1.832 CC)."
+              "Filhos exclusivos do falecido: sem reserva de 1/4, divisão igualitária por cabeça (Art. 1.832 CC)."
             );
           }
         }
@@ -352,7 +352,7 @@ export function PartilhaSimulator() {
         });
         rows.push({
           label: "Avós / Ascendentes de Grau Maior",
-          role: "Dividem 1/2 por linhas (paterna e materna — Art. 1.836, §2º)",
+          role: "Dividem 1/2 por linhas (paterna e materna, Art. 1.836, §2º)",
           meacao: 0,
           heranca: grandparentsShare,
           total: grandparentsShare,

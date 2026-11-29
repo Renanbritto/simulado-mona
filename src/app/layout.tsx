@@ -23,7 +23,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mona Simulado — Direito Internacional Público & Sucessões",
+  title: "Mona Simulado: Direito Internacional Público e Sucessões",
   description:
     "Plataforma de estudos pensada para tablet com apostilas detalhadas, casos reais, guia de marcação do Vade Mecum, simulador de partilha e exportação em PDF.",
   manifest: "/manifest.json",

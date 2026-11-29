@@ -55,7 +55,7 @@ export default function DipSimuladoPage() {
   return (
     <QuizEngine
       subject="dip"
-      title="Simulado — Direito Internacional Público"
+      title="Simulado: Direito Internacional Público"
       subtitle="Treine para sua prova de 10 questões de múltipla escolha sobre Direito Econômico (GATT/OMC) e Resolução Pacífica de Conflitos Internacionais com gabarito jurídico detalhado."
       questions={dipQuestions}
       presets={DIP_PRESETS}

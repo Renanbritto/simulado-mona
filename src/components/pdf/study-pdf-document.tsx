@@ -20,9 +20,9 @@ function cleanPdfText(input: string): string {
     .replaceAll("×", "x")
     .replaceAll("÷", "/")
     .replaceAll("•", "-")
-    .replaceAll("✦", "*")
-    .replaceAll("—", " - ")
-    .replaceAll("–", "-")
+    .replaceAll("\u2726", "*")
+    .replaceAll("\u2014", " - ")
+    .replaceAll("\u2013", "-")
     .replaceAll("‘", "'")
     .replaceAll("’", "'")
     .replaceAll("“", '"')
@@ -558,7 +558,7 @@ function VadeMecumPdfPage({ articles }: { articles: VadeArticle[] }) {
 
       <View style={styles.banner}>
         <Text style={styles.bannerEyebrow}>Mona Simulado · Prova com Consulta</Text>
-        <Text style={styles.bannerTitle}>Guia de Marcação do Vade Mecum — Partilha de Bens</Text>
+        <Text style={styles.bannerTitle}>Guia de Marcação do Vade Mecum: Partilha de Bens</Text>
         <Text style={styles.bannerSubtitle}>
           Artigos exatos do Código Civil (2002), CPC (2015) e entendimentos do STF/CNJ organizados por cor de marca-texto e remissões permitidas.
         </Text>
